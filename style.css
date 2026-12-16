@@ -91,6 +91,9 @@ h2{font-size:clamp(30px,4.4vw,46px);line-height:1.08;letter-spacing:-.03em;font-
 .price span{font-size:16px;font-weight:500;color:var(--mute);letter-spacing:0}
 .fine{color:var(--mute);font-size:14px}
 .plan.best{border-color:var(--g);background:linear-gradient(180deg,rgba(52,222,130,.08),var(--panel))}
+.plan.gold{border-color:var(--gold);background:linear-gradient(180deg,rgba(224,178,74,.08),var(--panel));box-shadow:0 0 0 1px rgba(224,178,74,.25),0 10px 40px -20px rgba(224,178,74,.5)}
+.plan.gold .fine{color:var(--gold)}
+.tag.gold{background:var(--gold)}
 .tag{position:absolute;top:-12px;left:28px;background:var(--g);color:#04140b;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;letter-spacing:.02em}
 .pro-list{list-style:none;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:900px;margin:40px auto 0}
 .pro-list li{padding:8px 16px;border:1px solid var(--line2);border-radius:999px;color:var(--soft);font-size:15px}
