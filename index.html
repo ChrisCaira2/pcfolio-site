@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PCfolio: the sports card portfolio app</title>
-<meta name="description" content="See every card you own, flip through your binder, and know what each is worth from recent sold prices. PCfolio is a sports card portfolio app for iPhone.">
+<title>PCfolio: the sports and trading card portfolio app</title>
+<meta name="description" content="See every card you own, flip through your binder, and know what each is worth from recent sold prices. PCfolio is a portfolio app for sports and trading cards, for iPhone.">
 <meta property="og:title" content="PCfolio: your whole card collection, anytime">
 <meta property="og:description" content="Not in a case. Not in a spreadsheet. Photos, values and a binder you can flip through, on your phone.">
 <meta property="og:image" content="img/portfolio.jpg">
@@ -33,7 +33,7 @@
 <section class="hero">
   <div class="wrap hero-in">
     <div class="hero-copy reveal">
-      <p class="eyebrow"><span class="dot"></span>Sports card portfolio for iPhone</p>
+      <p class="eyebrow"><span class="dot"></span>Sports and trading cards, on iPhone</p>
       <h1>Your whole collection,<br><em>anytime.</em></h1>
       <p class="lede">Your best cards are shut in a case or buried in a spreadsheet. PCfolio puts every card on your phone, with photos, real sold-price values and a binder you can flip through.</p>
       <div class="cta" id="get">
@@ -72,7 +72,7 @@
         <span class="num">01</span>
         <h3>See the whole collection</h3>
         <p>Total value, how it has moved, and a display case for your best cards. Open the app and your collection is just there, no digging through boxes.</p>
-        <ul class="ticks"><li>Value over time and gain or loss against cost</li><li>A private display case on your Portfolio</li><li>Raw or graded, with photos of the front and back</li></ul>
+        <ul class="ticks"><li>Value over time and gain or loss against cost</li><li>A private display case on your Portfolio</li><li>Sports and TCG cards, raw or graded, with photos of the front and back</li></ul>
       </div>
       <div class="art"><div class="phone"><img src="img/card.jpg" alt="A card page with comp value and gain" loading="lazy" width="640" height="1391"></div></div>
     </div>
@@ -92,9 +92,19 @@
         <span class="num">03</span>
         <h3>Know what it's worth</h3>
         <p>PCfolio values a card from the median of recent sold listings that match it. You see the sales behind every number and can leave out any that don't match.</p>
-        <ul class="ticks"><li>Raw cards from eBay sales</li><li>PSA slabs also check PSA's record of auction-house sales</li><li>A low-confidence label when the market is thin</li></ul>
+        <ul class="ticks"><li>Sports cards and slabs from eBay sales, raw TCG cards from TCGplayer</li><li>Valuable PSA slabs also check PSA's record of auction-house sales</li><li>A low-confidence label when the market is thin</li></ul>
       </div>
       <div class="art"><div class="phone"><img src="img/report.jpg" alt="The price report screen" loading="lazy" width="640" height="1391"></div></div>
+    </div>
+
+    <div class="row flip reveal">
+      <div class="text">
+        <span class="num">04</span>
+        <h3>Check a price before you buy</h3>
+        <p>With Pro, Lookup shows what any sports or TCG card is selling for without adding it to your collection. If a card has a reprint or an alternate art, pick the version you mean.</p>
+        <ul class="ticks"><li>Save cards you're after to a free wishlist with a target price</li><li>Compare selling raw with a PSA 9 or PSA 10, after grading costs (Pro)</li><li>Scan a PSA slab to fill in the card (Pro)</li></ul>
+      </div>
+      <div class="art"><div class="phone"><img src="img/lookup.jpg" alt="A lookup of a One Piece card with its value, version and price over time" loading="lazy" width="640" height="1391"></div></div>
     </div>
   </div>
 </section>
@@ -117,7 +127,7 @@
     <div class="head reveal">
       <p class="kicker">PCfolio Pro</p>
       <h2>For collectors who check prices often</h2>
-      <p class="sub">Free accounts get 40 comps lookups a month. Pro removes the limit and adds more.</p>
+      <p class="sub">Free accounts get 40 comps a month for the cards they own. Pro removes the limit and adds more.</p>
     </div>
     <div class="plans reveal">
       <div class="plan"><h3>Monthly</h3><p class="price">$4.99<span>/month</span></p><p class="fine">Renews automatically</p></div>
@@ -125,7 +135,7 @@
       <div class="plan gold"><span class="tag gold">Limited time</span><h3>Lifetime</h3><p class="price">$49.99<span> once</span></p><p class="fine">Limited time only</p></div>
     </div>
     <ul class="pro-list reveal">
-      <li>Unlimited comps</li><li>Bulk comps for 25 cards</li><li>Price report every two weeks, as a PDF</li><li>Import from a spreadsheet</li><li>PRO badge on Social</li>
+      <li>Unlimited comps</li><li>Lookup for any card</li><li>Grade or sell raw</li><li>PSA slab scanning</li><li>Price alerts on 15 wishlist cards</li><li>Bulk comps for 25 cards</li><li>Monthly price report, as a PDF</li><li>Import from a spreadsheet</li><li>PRO badge on Social</li>
     </ul>
   </div>
 </section>
@@ -135,7 +145,8 @@
   <div class="wrap narrow">
     <div class="head reveal"><p class="kicker">FAQ</p><h2>Questions</h2></div>
     <div class="faq reveal">
-      <details><summary>Where do the prices come from?</summary><p>From recent sold listings, through CompsAPI: eBay sales, plus PSA's record of auction sales for PSA slabs. The value is the median of sales that match your card.</p></details>
+      <details><summary>Which cards can I track?</summary><p>Sports cards of any sport, and trading card games including Pokémon, Magic, Yu-Gi-Oh!, One Piece and Lorcana. Raw or graded.</p></details>
+      <details><summary>Where do the prices come from?</summary><p>From recent sold listings, through CompsAPI: eBay sales, TCGplayer sales for raw TCG cards, plus PSA's record of auction sales for valuable PSA slabs. The value is the median of sales that match your card.</p></details>
       <details><summary>How accurate is a value?</summary><p>It's only as good as the sales behind it. A few sales can swing a value, so thin markets carry a "low confidence" label. Values describe past prices and are not financial advice.</p></details>
       <details><summary>Can other people see what I paid?</summary><p>No. Others see your cards and their values. Your cost, gains, notes and cert numbers stay private.</p></details>
       <details><summary>Do I need an account?</summary><p>You can look around in demo mode without one. To save your collection and look up comps, sign up for a free account.</p></details>
